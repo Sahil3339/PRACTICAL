@@ -1,0 +1,11 @@
+1) install the python 3.10.0
+2) python -m venv my_venv
+3) my_venv\Scripts\activate
+4) pip install ipykernel
+5) python -m ipykernel install --user --name=myenv --display-name "Python (MyEnv)"
+6) Launch or refresh your Jupyter Notebook
+7) Open a notebook file
+8) Go to the top menu: Kernel > Change Kernel
+9) Select your new environment (e.g., "Python (MyEnv)") from the list
+10) python -m pip install --upgrade tensorflow matplotlib numpy pandas scikit-learn seaborn yfinance
+11) 
